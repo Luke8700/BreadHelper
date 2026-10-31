@@ -1,7 +1,7 @@
 local FlagOnBerryPickupController = {}
 
 FlagOnBerryPickupController.name = "BreadHelper/FlagOnBerryPickupController"
-FlagOnBerryPickupController.depth = 0
+FlagOnBerryPickupController.depth = -1000000
 FlagOnBerryPickupController.texture = "loenn/BreadHelper/FlagPickupBerryController"
 FlagOnBerryPickupController.placements = {
 	name = "FlagOnBerryPickupController",

@@ -31,12 +31,18 @@ public class BreadHelperModule : EverestModule {
     public override void Load() {
         FlagOnBerryPickupController.Load();
         DashSpeedWater.Load();
+        RumbleController.Load();
+        StrictFeatherTurnController.Load();
+        FeatherCameraController.Load();
         // TODO: apply any hooks that should always be active
     }
 
     public override void Unload() {
         FlagOnBerryPickupController.Unload();
         DashSpeedWater.Unload();
+        RumbleController.Unload();
+        StrictFeatherTurnController.Unload();
+        FeatherCameraController.Unload();
         // TODO: unapply any hooks applied in Load()
     }
 }

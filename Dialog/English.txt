@@ -1,1 +1,2 @@
-SAMPLE_DIALOG_TEXT= Some sample text for your mod.
+modoptions_BreadHelper_ReplaceVanillaRumble= Override Vanilla Rumble Value
+modoptions_BreadHelper_Rumble= Rumble Intensity

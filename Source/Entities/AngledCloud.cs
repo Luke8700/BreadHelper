@@ -27,18 +27,19 @@ public class AngledCloud : Cloud
 
     private float sin;
 
-    private bool overrideriding;
+    private bool overrideRiding;
 
     private Image arrow;
     public AngledCloud(EntityData data, Vector2 offset) : base(data, offset)
     {
         Small = data.Bool("small");
         hasArrow = data.Bool("hasArrow");
+        //this code assumes default cloud behaviour is 270, (angle of initial movement)
         angle = 180 + data.Float("angle");
         startX = X;
-        overrideriding = false;
-        cos = Convert.ToSingle(Math.Cos(angle * (Math.PI / 180)));
-        sin = Convert.ToSingle(Math.Sin(Convert.ToDouble(angle * (Math.PI / 180))));
+        overrideRiding = false;
+        cos = (float) Math.Cos(angle * (Math.PI / 180));
+        sin = (float) Math.Sin(angle * (Math.PI / 180));
     }
 
     public override void Added(Scene scene)
@@ -203,7 +204,7 @@ public class AngledCloud : Cloud
                 {
                     playerRider2.Speed.Y = 200f * sin;
                     playerRider2.Speed.X = -200f * cos;
-                    overrideriding = true;
+                    overrideRiding = true;
                 }
                 if (fragile)
                 {
@@ -237,7 +238,7 @@ public class AngledCloud : Cloud
             numX = -130f * cos;
         }
         //finally, move the dang cloud
-        Logger.Debug($"{nameof(BreadHelperModule)}/{nameof(AngledCloud)}", $"{speedX}");
+        //Logger.Debug($"{nameof(BreadHelperModule)}/{nameof(AngledCloud)}", $"{speedX}");
         MoveV(speedY * Engine.DeltaTime, numY);
         MoveH(speedX * Engine.DeltaTime, numX);
     }
@@ -248,10 +249,10 @@ public class AngledCloud : Cloud
         {
             foreach (Actor entity in Scene.Tracker.GetEntities<Actor>())
             {
-                if (overrideriding)
+                if (overrideRiding)
                 {
                     entity.LiftSpeed = LiftSpeed;
-                    overrideriding = false;
+                    overrideRiding = false;
                 }
                 if (entity.IsRiding(this))
                 {

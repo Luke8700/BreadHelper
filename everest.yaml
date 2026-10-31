@@ -1,5 +1,5 @@
 - Name: BreadHelper
-  Version: 1.0.4
+  Version: 1.0.5
   DLL: bin/BreadHelper.dll
   Dependencies:
     - Name: EverestCore

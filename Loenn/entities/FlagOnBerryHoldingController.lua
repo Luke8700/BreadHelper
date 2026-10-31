@@ -1,7 +1,7 @@
 local FlagOnBerryHoldingController = {}
 
 FlagOnBerryHoldingController.name = "BreadHelper/FlagOnBerryHoldingController"
-FlagOnBerryHoldingController.depth = 0
+FlagOnBerryHoldingController.depth = -1000000
 FlagOnBerryHoldingController.texture = "loenn/BreadHelper/FlagHoldingBerryController"
 FlagOnBerryHoldingController.placements = {
 	name = "FlagOnBerryHoldingController",
