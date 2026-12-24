@@ -123,6 +123,12 @@ entities.BreadHelper/FeatherCameraController.attributes.description.enabled=If c
 entities.BreadHelper/FeatherCameraController.attributes.description.flag=The flag to enable this controller, leave blank to not use a flag.
 entities.BreadHelper/FeatherCameraController.attributes.description.invertFlag=Whether the flag should be inverted.
 
+# SummitTransitionMusicController
+entities.BreadHelper/SummitTransitionMusicController.placements.name.SummitTransitionMusicController=Summit Transition Music Controller
+entities.BreadHelper/SummitTransitionMusicController.placements.description.SummitTransitionMusicController=Random controller I threw together in 15 minutes to make summit transitions not affect music.
+
+# TRIGGERS
+
 # FlagOnNumSettingTrigger
 triggers.BreadHelper/FlagOnNumSettingTrigger.placements.name.FlagOnNumSettingTrigger=Flag On Settings Trigger (Number*)
 triggers.BreadHelper/FlagOnNumSettingTrigger.placements.description.FlagOnNumSettingTrigger=Sets a flag if the setting matches what's in the trigger.

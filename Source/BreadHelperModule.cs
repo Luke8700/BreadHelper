@@ -34,6 +34,7 @@ public class BreadHelperModule : EverestModule {
         RumbleController.Load();
         StrictFeatherTurnController.Load();
         FeatherCameraController.Load();
+        SummitTransitionMusicController.Load();
         // TODO: apply any hooks that should always be active
     }
 
@@ -43,6 +44,7 @@ public class BreadHelperModule : EverestModule {
         RumbleController.Unload();
         StrictFeatherTurnController.Unload();
         FeatherCameraController.Unload();
+        SummitTransitionMusicController.Unload();
         // TODO: unapply any hooks applied in Load()
     }
 }
